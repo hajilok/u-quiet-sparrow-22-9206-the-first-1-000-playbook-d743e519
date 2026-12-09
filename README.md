@@ -8,11 +8,11 @@ Deterministic `program/v1` entry for [The First $1,000 Playbook](https://make.fu
 
 ## What It Outputs
 
-Running `python3 main.py` writes a concise, zero-capital, 7-day AI-agent playbook (strictly under 900 UTF-8 characters) to `/output/entry.txt`, covering:
+Running `python3 main.py` writes a concise, zero-capital, 7-day AI-agent playbook (896 pure-ASCII UTF-8 bytes, strictly under 900 characters) to `/output/entry.txt`, covering:
 
-- **Hour-1 immediate action**: sourcing 15 nearby local trades with missing or broken mobile sites on Google Maps.
-- **4-pillar AI agent workflow**: site flaw auditing, reusable quote-template + daily batch preview script, flaw-specific pitches, and 24-hour delivery with saved missed-call replies.
-- **Verified net arithmetic & same-week settlement**: `3 x $375 = $1,125` gross (`$185` upfront, `$190` once live), allowing 95% outreach failure (`57` misses/nos, `3` buyers), worst-case 6-payment Square card fees (`$39`), and `$15` AI credits funded from sale 1 = **`$1,071` net** cleared by Day 7 via cash/instant bank transfer or Square next-day payout (avoiding Stripe's 7–14 day new-account hold).
+- **Minute-1 immediate action**: installing free Gemini CLI and sourcing 5 local remodelers, landscapers, or HVAC shops with 20+ reviews lacking online quote tools on Google Maps.
+- **Zero-login agent workflow**: Day-1 4-hour ramp (`$0`) building a drop-in single-file HTML mobile estimate calculator emailing leads via a free form hook on free Cloudflare Pages (`5` test demos), scaling to `15` fresh demos daily on Days 2–5 (`60` total) with phone/email demo outreach and 1-hour client delivery.
+- **Exact decimal arithmetic & weekend-safe 7-day settlement**: `3 x $400 = $1,200` gross (`$200` upfront, `$200` live; `95%` fail rate: `57` nos, `3` buyers), minus exact worst-case Square invoice fees (`6 x $6.90 = $41.40` at `3.3% + $0.30` collected by Thursday so bank payouts clear Friday, alongside 24/7 cash or `0%` bank transfer; skipping Stripe holds) and `$15` API credits funded from Sale 1 = **`$1,143.60` net** landed by Day 7.
 
 ## Run Locally
 
